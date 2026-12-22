@@ -1,0 +1,19 @@
+Logs/TLog.txt
+Logs/NavLog.txt
+starting connection
+arming transition
+Searching for a path ...
+global home [-122.3974533   37.7924804    0.       ], position [-122.3975225   37.7949988    0.207    ], local position [ 2.79376518e+02 -7.89334650e+00 -2.07000000e-01]
+North offset = -316, east offset = -445
+Local Start and Goal:  (595, 437) (596, 439)
+Found a path.
+3 waypoints
+Sending waypoints to simulator ...
+takeoff transition
+target position [279.  -8.   5.   0.]
+target position [279.          -7.           5.           1.57079633]
+target position [280.          -6.           5.           0.78539816]
+landing transition
+disarm transition
+manual transition
+Closing connection ...
